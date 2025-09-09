@@ -1,0 +1,117 @@
+[
+  {
+    "ContainingType": "ApiServico.Controllers.PrincipalController",
+    "Method": "Principal",
+    "RelativePath": "",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ApiServico.Controllers.PrincipalController",
+    "Method": "GetAutor",
+    "RelativePath": "autor",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_servico_master.Controllers.ChamadoController",
+    "Method": "BuscarTodos",
+    "RelativePath": "chamados",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_servico_master.Controllers.ChamadoController",
+    "Method": "Criar",
+    "RelativePath": "chamados",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "novoChamado",
+        "Type": "ApiServico.Models.Dto.ChamadoDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_servico_master.Controllers.ChamadoController",
+    "Method": "BuscarPorId",
+    "RelativePath": "chamados/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_servico_master.Controllers.ChamadoController",
+    "Method": "Remover",
+    "RelativePath": "chamados/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_servico_master.Controllers.ChamadoController",
+    "Method": "Atualizar",
+    "RelativePath": "chamados/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "AtualizarChamado",
+        "Type": "ApiServico.Models.Dto.ChamadoDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "api_servico_master.Controllers.ChamadoController",
+    "Method": "Fechar",
+    "RelativePath": "chamados/{id}/Fechamento",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

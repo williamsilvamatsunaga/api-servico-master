@@ -1,0 +1,6 @@
+@api_servico_master_HostAddress = http://localhost:5273
+
+GET {{api_servico_master_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
